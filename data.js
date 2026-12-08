@@ -821,6 +821,22 @@ const CONFS = [
     "note": "Abstracts only. Symposium proposals are due 18 Jan."
   },
   {
+    "id": "vsac",
+    "req": "Symposia, talk and poster abstracts, and artworks.",
+    "cats": [
+      "cog"
+    ],
+    "abbr": "VSAC",
+    "name": "Visual Science of Art Conference",
+    "url": "https://2027.vsac.eu/",
+    "when": "27–28 Aug 2027",
+    "place": "Padova, Italy",
+    "deadline": "2027-04-06",
+    "notify": "2027-05-26",
+    "abstractOnly": true,
+    "note": "Abstracts only. Symposium proposals are due 18 Jan. Satellite of ECVP."
+  },
+  {
     "id": "cosyne",
     "cats": [
       "cog"
